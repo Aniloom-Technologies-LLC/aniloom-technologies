@@ -6,7 +6,7 @@ const models = [
   { number: "01", title: "Managed Project Delivery", text: "For a new build, a defined improvement, or project recovery. We agree on deliverables, review points, and a delivery timeline, then manage the work." },
   { number: "02", title: "Monthly Development & Support", text: "For regular development, testing, maintenance, or design support. The agreement defines the work covered, review schedule, and support level." },
   { number: "03", title: "Discovery & Specialist Consulting", text: "For a project that needs a specification, architecture, prototype, or detailed plan before development. These deliverables are scoped as a separate paid milestone." },
-  { number: "04", title: "White-label Delivery", text: "For partners delivering work under their own brand. We agree on scope, ownership, confidentiality, and handoff requirements before production." },
+  { number: "04", title: "White-label Delivery", text: "For partners delivering work under their own brand. We agree on scope, ownership, confidentiality, and handoff requirements before production.", href: "/playable-ads/for-agencies/" },
 ];
 ---
 
@@ -20,7 +20,10 @@ const models = [
 
     <section class="model-grid section-shell section-pad">
       {models.map((model) => (
-        <article class="model-card" data-reveal><span>{model.number}</span><h2>{model.title}</h2><p>{model.text}</p></article>
+        <article class="model-card" data-reveal>
+          <span>{model.number}</span><h2>{model.title}</h2><p>{model.text}</p>
+          {model.href && <a class="text-link" href={model.href}>Playable ads for agencies</a>}
+        </article>
       ))}
     </section>
 
