@@ -27,7 +27,7 @@ preview behavior for each project. Provider specifications were reviewed in the
 source project on September 27, 2026.
 
 Owner approval on October 7 includes builds for all publicly supported networks
-as a bonus for the managed production packages. This applies to each of the seven Playable 6-Pack + 1 creatives. The Micro builder is in development and has separate launch scope.
+as a bonus for the managed production packages. This applies to each of the seven Playable 6-Pack + 1 creatives. Micro Playable has its own one-tap scope as listed on Pricing.
 Confirm current provider and account requirements per project. This does not
 extend public support to the excluded profiles or guarantee campaign acceptance.
 

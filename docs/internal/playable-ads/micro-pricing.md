@@ -1,6 +1,6 @@
 # Micro Playable price rationale
 
-The October 7 rationale below is historical. On November 27, 2026, the owner set a planned price of $49 USD per playable for the AI builder. Pricing identifies the builder as in development. Do not list $19, promise managed-service delivery at $49, or open orders before launch. The Brand System owns the current offer.
+The October 7 rationale below is historical. The owner approved Micro Playable as an available one-tap service starting at $49 USD per playable. The site accepts inquiries through the standard package contact link. The Brand System owns the current offer.
 
 Reviewed October 7, 2026. Internal commercial reasoning, not public evidence.
 
