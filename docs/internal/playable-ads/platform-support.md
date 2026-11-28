@@ -27,7 +27,7 @@ preview behavior for each project. Provider specifications were reviewed in the
 source project on September 27, 2026.
 
 Owner approval on October 7 includes builds for all publicly supported networks
-as a bonus in all three playable production packages, and for all three Custom skins.
+as a bonus for the managed production packages. This applies to each of the seven Playable Campaign Pack creatives. The Micro builder is in development and has separate launch scope.
 Confirm current provider and account requirements per project. This does not
 extend public support to the excluded profiles or guarantee campaign acceptance.
 
@@ -44,7 +44,7 @@ scene without recoloring. Empty alt text avoids repeating the adjacent visible n
 
 ## Production checks and delivery, October 7, 2026
 
-Owner direction positions Playable Ads as the finished creative, with checks embedded in production. Standalone third-party playable testing is omitted from both playable pages. Overview describes capabilities; Pricing defines the commercial base scope. This direction supersedes the earlier public development-versus-QA split with $799 Simple, $4,499 Custom (3 skins), and the owner-requested Micro production path from $299.
+Owner direction positions Playable Ads as the finished creative, with checks embedded in production. Standalone third-party playable testing is omitted from both playable pages. Overview describes capabilities; Pricing defines the commercial base scope. Current commercial scope and pricing live in the companion Brand System's offers and proof library.
 
 Verified against companion `../playable-ads/docs/PROVIDERS.md` (Manual playable validators), `docs/PLAYABLE_WORKFLOW.md` (responsive and final-artifact checks), and `docs/CLOUDFLARE_HOSTING.md`:
 
