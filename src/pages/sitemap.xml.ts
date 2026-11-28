@@ -15,6 +15,7 @@ export async function GET() {
     "how-we-work/",
     "insights/",
     "playable-ads/",
+    "playable-ads/for-agencies/",
     "playable-ads/pricing/",
     "quality-engineering/",
     "quality-engineering/pricing/",

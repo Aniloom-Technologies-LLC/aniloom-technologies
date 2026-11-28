@@ -1,0 +1,79 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import GradientText from "../../components/GradientText.astro";
+import PlayableNav from "../../components/PlayableNav.astro";
+import Scene from "../../components/Scene.astro";
+
+const contact = "/contact/?topic=Playable%20Ads%20for%20Agencies";
+const pack = "/playable-ads/pricing/#custom-playable";
+const pilot = "/playable-ads/pricing/#adapted-playable";
+
+const concepts = [
+  { name: "Match the tiles", action: "Swap two tiles to complete the first match. Open with the game's familiar core move." },
+  { name: "Clear the tray", action: "Pick matching pieces to free space in a crowded tray. Put the space limit front and center." },
+  { name: "Find the missing piece", action: "Search a small board for the tile that fits an empty slot. Open with a missing object the player can spot." },
+  { name: "Finish the pattern", action: "Place the last tiles in a partially filled pattern. Give the player a target they can see from the first screen." },
+  { name: "Free the character", action: "Make a match next to a blocked character to open a path. Give the same matching action a story goal." },
+  { name: "Complete a near win", action: "Start one match away from the result. Let the player finish the board with one decisive move." },
+  { name: "Play against the clock", action: "Clear a short board before time runs out. Use a visible timer to introduce urgency." },
+];
+---
+
+<BaseLayout title="Playable Ads for Agencies | Aniloom Technologies" description="Outsource white-label HTML5 playable ad production to Aniloom. See how agency reviews, client communication, source handoff, and ad-network delivery work.">
+  <main id="main-content">
+    <PlayableNav />
+
+    <header class="page-hero agency-hero section-shell">
+      <h1>Playable ads <GradientText>for agencies</GradientText></h1>
+      <p class="page-hero__lead">Aniloom builds white-label HTML5 playable ads for creative and media buying teams. Your agency can stay the client's point of contact while we develop the ads and prepare the files for your target networks.</p>
+      <div class="page-hero__actions">
+        <a class="button" href={contact}>Discuss your agency brief</a>
+        <a class="text-link" href={pack}>See the Playable 6-Pack + 1 <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <article class="article-content agency-content section-shell section-pad" aria-label="Playable production for agencies">
+      <h2>Can our agency stay client-facing?</h2>
+      <p>Yes. Your agency can collect the client's feedback and send us one set of notes for each review. Before work starts, we agree who approves the concepts and builds, who joins reviews, and whose branding appears on the work.</p>
+      <p>Tell us if the project requires an NDA. We agree on confidentiality, ownership, and portfolio permissions before production. The agreement spells out what you can pass to your client and which assets carry separate license terms.</p>
+
+      <h2>What do we need for a brief?</h2>
+      <p>Share a game build, store page, or product link and the action you want the player to try. Include your target ad networks, the store or landing page link, and the first date you need files. Name the person who will approve the work.</p>
+      <p>Send the artwork, UI, animation, and brand guidance you already have. Screenshots and gameplay videos are useful references for scoping. They help us decide what can be reused and what needs to be created for the playable.</p>
+
+      <h2>What can 7 playables for one game look like?</h2>
+      <p>The Playable 6-Pack + 1 covers 7 distinct ads for one game or product. The set can share approved artwork, interface elements, and sound. We agree what changes in each creative, such as the opening, goal, or gameplay mechanic.</p>
+      <p>For example, a puzzle game could use the same tiles and characters to explore 7 ideas in one brief.</p>
+      <ol>
+        {concepts.map(({ name, action }) => <li><strong>{name}.</strong> {action}</li>)}
+      </ol>
+      <p>This is an illustrative brief. To try the matching mechanic, <a href="/playable-ads/#magic-thai-c">play Match Three to Clear Trays</a>.</p>
+
+      <h2>How do reviews and delivery work?</h2>
+      <p>We agree on the concepts and the first review date. Your team reviews working browser demos and consolidates feedback before we prepare the final builds. If your launch needs files in batches, share the deadlines in your brief so we can confirm the delivery milestones in the proposal.</p>
+      <p>For each playable in the pack, you receive project source files, a live browser demo, and builds for the supported ad networks. We check the interaction, screen layouts, destination button, and delivery files. The ad network decides whether to accept the campaign. Your agency can run the creative tests, with media buying and reporting available under a separate scope.</p>
+
+      <h2>Can we start with a pilot or order another pack?</h2>
+      <p>Start with <a href={pilot}>Simple Playable</a> if you want to review one finished ad together before ordering a set. Choose the <a href={pack}>Playable 6-Pack + 1</a> for 7 creatives for one product. We suggest using the pack for a month of creative testing. We agree on the production schedule and scope for any follow-up pack or other client product separately.</p>
+    </article>
+
+    <Scene appearance="dark">
+      <section class="callout section-shell section-pad">
+        <h2>Share your agency brief.</h2>
+        <p>Send the product link, available assets, target ad networks, and first delivery date. We’ll discuss the scope, review process, and handoff.</p>
+        <a class="button" href={contact}>Discuss your agency brief</a>
+      </section>
+    </Scene>
+  </main>
+</BaseLayout>
+
+<style>
+  .agency-hero {
+    min-height: 0;
+    padding-bottom: clamp(44px, 7vw, 96px);
+  }
+
+  .agency-content > h2:first-child {
+    margin-top: 0;
+  }
+</style>
